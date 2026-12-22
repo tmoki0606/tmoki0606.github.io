@@ -1,4 +1,9 @@
 module.exports = function (eleventyConfig) {
+    // 静的ファイルをそのまま出力フォルダへコピー
+    eleventyConfig.addPassthroughCopy("src/css");
+    eleventyConfig.addPassthroughCopy("src/images");
+    eleventyConfig.addPassthroughCopy("src/js");
+    
     return {
         // 入力・出力フォルダの設定
         dir: {
@@ -8,7 +13,7 @@ module.exports = function (eleventyConfig) {
             data: "_data"
         },
 
-        // 試用するテンプレート形式
+        // 使用するテンプレート形式
         templateFormats: ["njk", "md", "html"],
 
         // HTMLやMarkdownを処理するエンジン
