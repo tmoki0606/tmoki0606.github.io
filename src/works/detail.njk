@@ -1,0 +1,32 @@
+---
+pagination:
+  data: works
+  size: 1
+  alias: work
+
+permalink: "works/{{ work.slug }}/index.html"
+
+layout: "base.njk"
+
+eleventyComputed:
+  title: "{{ work.title }}"
+---
+
+<article class="work-detail">
+  <header class="work-detail-header">
+    <p class="work-category">
+      {{ work.category }}
+    </p>
+    <h1>{{ work.title }}</h1>
+    <p class="work-date">
+      {{ work.date }}
+    </p>
+  </header>
+
+  <section class="work-detail-overview">
+    <h2>Overview</h2>
+    <p>{{ work.description }}</p>
+  </section>
+
+  <a href="/works/">Back to Works</a>
+</article>

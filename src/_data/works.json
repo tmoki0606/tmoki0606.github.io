@@ -2,20 +2,26 @@
 [
   {
     "title": "サンプル作品 A",
+    "slug": "sample-a",
     "category": "Development",
     "date": "2026-12-22",
-    "description": "Webサイトやアプリケーションの制作サンプルです。"
+    "description": "Webサイトやアプリケーションの制作サンプルです。",
+    "thumbnail": "/images/works/sample-b.jpg"
   },
   {
     "title": "サンプル作品 B",
+    "slug": "sample-b",
     "category": "Design",
     "date": "2026-12-15",
-    "description": "デザインやUI設計の制作サンプルです。"
+    "description": "デザインやUI設計の制作サンプルです。",
+    "thumbnail": "/images/works/sample-b.jpg"
   },
   {
     "title": "サンプル作品 C",
+    "slug": "sample-c",
     "category": "Creative",
     "date": "2026-12-10",
-    "description": "映像や画像などの制作サンプルです。"
+    "description": "映像や画像などの制作サンプルです。",
+    "thumbnail": "/images/works/sample-c.jpg"
   }
 ]
