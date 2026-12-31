@@ -1,0 +1,27 @@
+---
+layout: "base.njk"
+title: "WORKS"
+permalink: "/works/index.html"
+---
+
+<section class="page-header">
+    <p class="page-label">WORKS</p>
+    <h1>Works</h1>
+    <p>これまでに制作したもの</p>
+</section>
+
+<section class="works-list">
+    {% for work in works %}
+        <article class="work-card">
+            <p class="work-category">
+                {{ work.category }}
+            </p>
+
+            <h2>{{ work.title }}</h2>
+
+            <p class="work-date">
+                {{ work.date }}
+            </p>
+        </article>
+    {% endfor %}
+</section>

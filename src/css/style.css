@@ -78,3 +78,59 @@ footer {
     padding: 20px;
   }
 }
+
+
+/* Page Header */
+
+.page-header {
+  margin-bottom: 64px;
+}
+
+.page-label {
+  color: #858585;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+/* Works */
+
+.works-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.work-card {
+  padding: 24px;
+  background: #FFFFFF;
+  border-radius: 8px;
+}
+
+.work-category,
+.work-date {
+  color: #858585;
+  font-size: 12px;
+}
+
+.work-card h2 {
+  font-size: 20px;
+  margin: 16px 0;
+}
+
+@media (max-width: 800px) {
+  .works-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .works-list {
+    grid-template-columns: 1fr;
+  }
+}

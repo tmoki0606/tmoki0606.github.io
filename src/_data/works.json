@@ -1,0 +1,21 @@
+
+[
+  {
+    "title": "サンプル作品 A",
+    "category": "Development",
+    "date": "2026-12-22",
+    "description": "Webサイトやアプリケーションの制作サンプルです。"
+  },
+  {
+    "title": "サンプル作品 B",
+    "category": "Design",
+    "date": "2026-12-15",
+    "description": "デザインやUI設計の制作サンプルです。"
+  },
+  {
+    "title": "サンプル作品 C",
+    "category": "Creative",
+    "date": "2026-12-10",
+    "description": "映像や画像などの制作サンプルです。"
+  }
+]
