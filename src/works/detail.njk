@@ -13,6 +13,19 @@ eleventyComputed:
 ---
 
 <article class="work-detail">
+
+  <div class="work-detail-hero">
+    {% if work.mainImage %}
+      <div class="work-detail-main-image">
+        <img src="{{ work.mainImage }}" alt="{{ work.title }}">
+      </div>
+    {% else %}
+      <div class="workimage-placeholder">
+        No Image
+      </div>
+    {% endif %}
+  </div>
+
   <header class="work-detail-header">
     <p class="work-category">
       {{ work.category }}
@@ -29,4 +42,5 @@ eleventyComputed:
   </section>
 
   <a href="/works/">Back to Works</a>
+  
 </article>
